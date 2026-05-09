@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+data/raw/
+data/processed/
+data/generated/
+models/
+*.pt
+*.pkl
+*.npy
+.DS_Store

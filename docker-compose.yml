@@ -1,0 +1,12 @@
+services:
+  ai-simulator:
+    build: .
+    ports:
+      - "8050:8501"
+    volumes:
+      - ai_sim_data:/app/data
+      - ai_sim_models:/app/models
+
+volumes:
+  ai_sim_data:
+  ai_sim_models:
